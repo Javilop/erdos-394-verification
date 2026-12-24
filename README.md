@@ -9,6 +9,8 @@ $$
 
 [Colin Snyder, Star Fleet Math](https://starfleetmath.com/) is credited for the proofs and Lean formalizations in [the source registry](https://github.com/williamjblair/lean-proofs/blob/4f915a323443bfb1709a6805a013812016dca88a/proofs.yaml#L692-L716). [Will Blair's mirror](https://github.com/williamjblair/lean-proofs/tree/4f915a323443bfb1709a6805a013812016dca88a/starfleet/erdos-394) hosts the cited project and records an earlier independent check. This repository fetches that snapshot on demand and adds a statement comparison and a quantitative corollary. No priority claim is made.
 
+[Erdős Problem a Day, 25 July](https://erdosproblemaday.com/day/489-394-starfleet-independent-verification) reported its own independent build of Snyder's proofs of 394 and 489. The additional steps here include the comparison for natural and real cutoffs and the quantitative bound for several successive ratios.
+
 ## Which statements are checked?
 
 [Formal Conjectures, problem 394](https://github.com/google-deepmind/formal-conjectures/blob/5f2098d5aa4410777edbbc2d49b5b8671eec7835/FormalConjectures/ErdosProblems/394.lean) gives two main targets. The [EPAD summary](https://erdosproblemaday.com/problem/394) displays the first. [Review394.lean](Review394.lean) reproduces the catalogue's minimum and both targets under a new namespace. The equality of the minima and the equality of the real-cutoff sums hold by definition.
