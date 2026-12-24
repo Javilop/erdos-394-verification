@@ -1,0 +1,34 @@
+{
+  "number": 394,
+  "repo": "williamjblair/lean-proofs",
+  "path": "starfleet/erdos-394",
+  "commit": "4f915a323443bfb1709a6805a013812016dca88a",
+  "lean_commit": "68218e876d2a38b1985b8590fff244a83c321783",
+  "mathlib": "fabf563a7c95a166b8d7b6efca11c8b4dc9d911f",
+  "theorems": [
+    "Research.erdos394_first_question_proved",
+    "Research.erdos394_second_target_proved",
+    "Research.eventually_dense_adjacent_three_mul_bound_uniform",
+    "Research.eventually_Tsum_two_log_saving"
+  ],
+  "controls": 3,
+  "reports": [
+    "Research.erdos394_first_question_proved",
+    "Research.erdos394_second_target_proved",
+    "Research.eventually_dense_adjacent_three_mul_bound_uniform",
+    "Research.eventually_Tsum_two_log_saving",
+    "Review394.t_eq",
+    "Review394.sum_eq",
+    "Review394.first_real",
+    "Review394.erdos_394.parts.i",
+    "Review394.erdos_394.parts.ii",
+    "Review394.adjacent",
+    "Review394.fixed_steps",
+    "Review394.combined"
+  ],
+  "fc_commit": "5f2098d5aa4410777edbbc2d49b5b8671eec7835",
+  "catalogue": {
+    "FormalConjectures/ErdosProblems/394.lean": "a97ef5f128a81e3e55f39a367bcff2f0c7fcbbb22f7418f085bf675815a6a0c7",
+    "FormalConjecturesForMathlib/Analysis/Asymptotics/Basic.lean": "575587f1e453476ac68dd3939614f70be912084a150a3a7803089ba72dbe4c30"
+  }
+}
